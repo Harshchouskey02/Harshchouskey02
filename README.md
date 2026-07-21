@@ -22,17 +22,7 @@ Python backend developer specializing in **Django** and applied **Generative AI*
 
 ---
 
-### 📌 Pinned Projects
-
-- **[400°C – Restaurant & Table Booking Platform](https://github.com/Harshchouksey02/Resturant-Table-Booking-System)** — Full-stack restaurant management system (Django + MySQL/SQLite), live on PythonAnywhere.
-- **[NL-to-SQL Query System](https://github.com/Harshchouksey02/AI-Powered-Natural-Language-to-SQL-Query-System)** — Converts plain-English queries into SQL using LangChain + Gemini.
-- **[AI Resume Analyzer](https://github.com/Harshchouksey02/AI-Resume-Analyzer-ATS)** — ATS-style resume screening tool with Gemini LLM + radar-chart visualization.
-- **[JARVIS AI Voice Assistant](https://github.com/Harshchouksey02/jarvis-ai-voice-assistant)** — Real-time voice assistant using Groq's Llama 3.3.
-
----
-
 ### 📫 Connect With Me
 
 - **Email:** harshchouksey374@gmail.com
 - **LinkedIn:** [linkedin.com/in/harshchouksey374](https://linkedin.com/in/harshchouksey374)
-- **GitHub:** [github.com/Harshchouksey02](https://github.com/Harshchouksey02)
